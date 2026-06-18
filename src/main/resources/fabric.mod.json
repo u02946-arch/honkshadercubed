@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chaoscubed",
+  "version": "0.1.0",
+  "name": "Chaos Cubed",
+  "description": "Transforms shader effects into a world-space 16x16x16 cubic aesthetic.",
+  "authors": ["u02946-arch"],
+  "entrypoints": {
+    "client": [
+      "com.u02946arch.chaoscubed.ChaosCubedMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "fabric": "*",
+    "minecraft": "1.26.2"
+  },
+  "environment": "*"
+}

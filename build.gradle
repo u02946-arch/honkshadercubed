@@ -1,0 +1,19 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.u02946arch'
+version = '0.1.0'
+sourceCompatibility = '17'
+
+def repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+}
+
+dependencies {
+    // Replace versions as needed for your environment
+    // Fabric Loom and Fabric API tooling omitted for brevity — add Loom plugin locally if building
+}
+
+// This is a scaffold. Add Fabric Loom plugin and correct mappings/loom config to build the mod.
